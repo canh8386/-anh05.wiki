@@ -1,5 +1,5 @@
-Giới thiệu về PHP
-1.1. Giới thiệu
+# Giới thiệu về PHP
+## 1.1. Giới thiệu
 
 PHP (Hypertext Preprocessor) là một ngôn ngữ lập trình kịch bản phía máy chủ (server-side scripting language) mã nguồn mở, được phát triển từ năm 1994. PHP được thiết kế để:
 
@@ -11,7 +11,7 @@ Xử lý yêu cầu từ phía người dùng và trả về kết quả dưới
 
 Với PHP, trang web không chỉ hiển thị nội dung tĩnh mà còn có thể thay đổi theo người dùng hoặc dữ liệu.
 
-1.2. Cú pháp PHP
+## 1.2. Cú pháp PHP
 Thẻ PHP
 <?php
   echo "Xin chào PHP!";
@@ -42,7 +42,7 @@ Cú pháp câu lệnh
 
 Mỗi câu lệnh phải kết thúc bằng dấu ;.
 
-1.3. Cấu trúc điều khiển
+## 1.3. Cấu trúc điều khiển
 Câu lệnh điều kiện
 <?php
   $diem = 8;
@@ -62,7 +62,7 @@ Vòng lặp
   }
 ?>
 
-1.4. Hàm
+## 1.4. Hàm
 Định nghĩa và gọi hàm
 <?php
   function xinChao($ten) {
@@ -76,7 +76,7 @@ Truyền tham số và trả về giá trị
 
 Hàm có thể nhận tham số và trả về kết quả để tái sử dụng.
 
-1.5. Vai trò của PHP trong phát triển ứng dụng web
+## 1.5. Vai trò của PHP trong phát triển ứng dụng web
 
 PHP đóng vai trò như "bộ não" của ứng dụng web:
 
